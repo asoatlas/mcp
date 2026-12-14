@@ -9,6 +9,7 @@ This repository holds the public manifests for its hosted MCP server, so any MCP
 - **Server URL:** `https://asoatlas.com/mcp` (Streamable HTTP)
 - **Auth:** OAuth 2.1 with PKCE and dynamic client registration, or a personal access token for headless agents
 - **Docs:** https://asoatlas.com/docs/connect-your-ai
+- **Listed in:** the [official MCP Registry](https://registry.modelcontextprotocol.io) and [Glama](https://glama.ai/mcp/connectors/com.asoatlas/mcp)
 - **Requires:** an ASO Atlas account with an active subscription ($9/month, unlimited apps and keywords)
 
 ## Install
