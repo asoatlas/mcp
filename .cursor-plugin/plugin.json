@@ -1,0 +1,26 @@
+{
+  "name": "aso-atlas",
+  "displayName": "ASO Atlas",
+  "version": "1.1.0",
+  "description": "App Store Optimization inside your agent: research App Store and Google Play keywords with Apple-reported popularity and difficulty, track rankings per storefront, review competitors and read your App Store Connect performance.",
+  "author": {
+    "name": "ASO Atlas",
+    "email": "support@asoatlas.com"
+  },
+  "homepage": "https://asoatlas.com/docs/connect-your-ai",
+  "repository": "https://github.com/asoatlas/mcp",
+  "license": "MIT",
+  "keywords": [
+    "aso",
+    "app-store",
+    "google-play",
+    "app-store-optimization",
+    "keywords",
+    "rank-tracking",
+    "ios",
+    "android",
+    "app-store-connect"
+  ],
+  "logo": "assets/icon.svg",
+  "mcpServers": ".cursor-plugin/mcp.json"
+}

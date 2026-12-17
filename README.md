@@ -163,7 +163,8 @@ Every tool carries `readOnlyHint`, `destructiveHint` and `openWorldHint` annotat
 
 - `server.json`: the entry published to the [official MCP Registry](https://registry.modelcontextprotocol.io) as `com.asoatlas/mcp`
 - `.claude-plugin/plugin.json` + `.claude-plugin/marketplace.json` + `.mcp.json` + `skills/aso-atlas/SKILL.md`: a Claude Code plugin bundling the server with a skill
-- `plugin.json` + `mcp.json`: the same as an [Agent Plugin](https://agent-plugins.org) for Codex (OpenAI settings under `extensions.com.openai`), Cursor and compatible clients; `.agents/plugins/marketplace.json` makes the repository a Codex marketplace
+- `.cursor-plugin/plugin.json` + `.cursor-plugin/mcp.json`: the Cursor (Grok Build) plugin manifest, with the skill and the hosted server
+- `plugin.json` + `mcp.json`: the same as an [Agent Plugin](https://agent-plugins.org) for Codex (OpenAI settings under `extensions.com.openai`) and compatible clients; `.agents/plugins/marketplace.json` makes the repository a Codex marketplace
 - `gemini-extension.json`: a Gemini CLI extension (server + the skill)
 - `.antigravity-plugin/plugin.json` + `mcp_config.json`: an Antigravity plugin (server + the skill); `plugins/aso-atlas/` holds the same without the skill
 - `SETUP.md`: the connection walkthrough a client can follow after install
