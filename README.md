@@ -9,14 +9,14 @@ This repository holds the public manifests for its hosted MCP server, so any MCP
 - **Server URL:** `https://asoatlas.com/mcp` (Streamable HTTP)
 - **Auth:** OAuth 2.1 with PKCE and dynamic client registration, or a personal access token for headless agents
 - **Docs:** https://asoatlas.com/docs/connect-your-ai
-- **Listed in:** the [official MCP Registry](https://registry.modelcontextprotocol.io) and [Glama](https://glama.ai/mcp/connectors/com.asoatlas/mcp)
+- **Listed in:** the [Claude connector directory](https://claude.ai/directory/aso-atlas), the [ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6acfae72f790819188c13c078f5c0323), the [official MCP Registry](https://registry.modelcontextprotocol.io), the [GitHub MCP Registry](https://github.com/mcp/com.asoatlas/mcp) and [Glama](https://glama.ai/mcp/connectors/com.asoatlas/mcp)
 - **Requires:** an ASO Atlas account with an active subscription ($9/month, unlimited apps and keywords)
 
 ## Install
 
 ### Claude
 
-Claude.ai (web or desktop): Settings → Connectors → Add custom connector → paste the server URL and approve the consent screen.
+Claude.ai (web or desktop): [open ASO Atlas in the Claude connector directory](https://claude.ai/directory/aso-atlas), click Connect and approve the consent screen. Or Settings → Connectors → Add custom connector → paste the server URL.
 
 Claude Code:
 
@@ -116,7 +116,7 @@ then `codex mcp login asoatlas` to approve the consent screen.
 
 ### ChatGPT
 
-Settings → Security and login → turn on Developer mode, then Plugins → + → paste the server URL. The OAuth prompt signs you in to ASO Atlas.
+[Open ASO Atlas in the ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6acfae72f790819188c13c078f5c0323), connect it and approve the ASO Atlas consent screen. Then type `@ASO Atlas` in a chat or pick it from the plus menu.
 
 ### Hermes Agent, containers and other headless clients
 
