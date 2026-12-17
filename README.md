@@ -10,6 +10,7 @@ This repository holds the public manifests for its hosted MCP server, so any MCP
 - **Auth:** OAuth 2.1 with PKCE and dynamic client registration, or a personal access token for headless agents
 - **Docs:** https://asoatlas.com/docs/connect-your-ai
 - **Listed in:** the [Claude connector directory](https://claude.ai/directory/aso-atlas), the [ChatGPT plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6acfae72f790819188c13c078f5c0323), the [official MCP Registry](https://registry.modelcontextprotocol.io), the [GitHub MCP Registry](https://github.com/mcp/com.asoatlas/mcp) and [Glama](https://glama.ai/mcp/connectors/com.asoatlas/mcp)
+- **Skills:** ten ASO skills built on this server (keyword research, metadata, audits, competitor gaps, weekly reviews and more) at [asoatlas/aso-skills](https://github.com/asoatlas/aso-skills): `npx skills add asoatlas/aso-skills`
 - **Requires:** an ASO Atlas account with an active subscription ($9/month, unlimited apps and keywords)
 
 ## Install
